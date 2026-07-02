@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+langchain
+langgraph
+langchain-google-genai
+sentence-transformers
+faiss-cpu
+lightgbm
+scikit-learn
+pandas
+numpy
+duckdb
+python-multipart
+pydantic
+python-dotenv
